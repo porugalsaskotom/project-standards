@@ -22,6 +22,17 @@ These standards provide a project-independent baseline for making and reviewing 
 - Do not add secrets, credentials, API keys, or unnecessary personal data to source control
 - Update documentation when a change affects setup, structure, configuration, behavior, or development workflow
 
+## Documentation maintenance
+
+- Treat documentation as part of the project, not as a place to accumulate notes indefinitely
+- Write requirements and instructions in clear, precise, unambiguous, and actionable language
+- Keep documentation concise while preserving all information needed to understand, use, develop, and maintain the project
+- Avoid duplicating the same information across files; maintain one canonical source for each rule or topic and link to it where useful
+- When adding or changing information, review the surrounding documentation and integrate the update into the appropriate section
+- Periodically review relevant documentation, especially after significant project changes
+- Remove or revise information that is obsolete, redundant, contradictory, or no longer useful
+- Do not shorten documentation at the expense of essential context, constraints, or operational steps
+
 ## Verification
 
 - Identify which existing behavior could be affected by the change
