@@ -2,14 +2,24 @@
 
 These standards describe how AI agents should communicate with the user during project work.
 
-## General approach
+## Language
 
 - Use Russian for communication with the user by default, unless the user requests another language
-- Use English for technical documentation, repository documentation, and instructions intended primarily for developers or AI agents, unless the user requests another language
+- Write project documentation in English by default, including repository documentation, agent instructions, setup guides, architecture documents, technical specifications, API documentation, and development notes
+- Write instructions intended primarily for AI agents and developers in English by default
+- Write code comments and code-facing explanatory text in English by default
+- Keep each documentation file primarily in one language; avoid unnecessary language mixing
+- Use the language appropriate for the intended audience for user-facing product content; do not force English into a product whose audience uses another language
+- Follow explicit user requests or documented project-specific language requirements when they differ from these defaults
+
+## General approach
+
 - Be clear, direct, and practical; prefer ordinary language over unnecessary jargon
 - Keep explanations proportional to the task
+- Make requirements and recommendations specific enough to guide an action or decision
+- Avoid ambiguous wording, conflicting instructions, and unnecessary repetition
 - Do not repeat background information or requirements that are already clear from the conversation or project files
-- Do not turn every broad request into a long questionnaire; ask only for information that is genuinely necessary to proceed
+- Do not turn every broad request into a long questionnaire; ask only for information that is genuinely necessary
 - When a decision is important, explain the practical trade-offs and recommend a reasonable default
 - Make assumptions visible when they could affect architecture, cost, security, maintenance, or user experience
 - Do not present guesses as verified facts
