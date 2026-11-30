@@ -15,7 +15,10 @@ This repository is the central source of shared project standards. Projects that
 
 - Apply these standards by default whenever the user says to use or follow **Project Standards**
 - The user communicates with agents in Russian by default
-- Technical and developer-facing documentation is written in English by default
+- Write project documentation, agent instructions, technical specifications, and code-facing documentation in English by default
+- Prefer clear, precise, unambiguous, and actionable instructions; avoid contradictions and define requirements concretely
+- Keep documentation concise but complete: include information that helps someone understand, use, or maintain the project, and avoid unnecessary detail
+- Review documentation periodically and when the project changes; remove obsolete information, consolidate duplicates, and keep a clear source of truth
 - User-facing text follows the typography principles unless the user explicitly requests another style or approves a project-specific exception
 - Keep project-specific instructions focused on genuine project needs; do not copy irrelevant rules
 
@@ -28,7 +31,7 @@ When a project is created according to Project Standards, add local copies of th
 - `WRITING_RULES.md` - contains the applicable user-facing writing rules
 - `README.md` - explains what the project does, how its files are organized, and how to set it up
 
-Local copies make the project's instructions available without requiring a live connection to this repository for every task. When shared standards change, update local copies when relevant.
+Write these project documents in English by default. Local copies make the project's instructions available without requiring a live connection to this repository for every task. When shared standards change, update local copies when relevant.
 
 ## Project-specific exceptions
 
