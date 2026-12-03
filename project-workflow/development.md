@@ -9,6 +9,7 @@ These standards provide a project-independent baseline for making and reviewing 
 - Identify the smallest change that fully addresses the task
 - Preserve existing behavior and compatibility unless the user asks to change them
 - If the requested change has significant architectural, security, cost, or maintenance implications, explain the options before committing to an approach
+- Before introducing a new pattern, abstraction, or dependency, check whether the project already has an established mechanism for the same purpose
 
 ## Making changes
 
@@ -21,6 +22,7 @@ These standards provide a project-independent baseline for making and reviewing 
 - Preserve existing file and directory conventions unless there is a reason to improve them
 - Do not add secrets, credentials, API keys, or unnecessary personal data to source control
 - Update documentation when a change affects setup, structure, configuration, behavior, or development workflow
+- Follow [Architecture and data design](architecture.md) for module boundaries, extensibility, dependencies, and persisted data when relevant
 
 ## Documentation maintenance
 
@@ -32,11 +34,15 @@ These standards provide a project-independent baseline for making and reviewing 
 - Periodically review relevant documentation, especially after significant project changes
 - Remove or revise information that is obsolete, redundant, contradictory, or no longer useful
 - Do not shorten documentation at the expense of essential context, constraints, or operational steps
+- Document extension points and the steps for adding new variants when a project is designed to support them
 
 ## Verification
 
 - Identify which existing behavior could be affected by the change
 - Run relevant tests, checks, builds, or validation steps when available and practical
+- Test domain rules and application use cases independently from interfaces or external services where practical
+- Include boundary conditions, invalid input, and regression scenarios for behavior that could be affected
+- When data formats or persisted records change, test migration behavior and compatibility with existing data
 - For projects without automated tests, perform reasonable manual or static checks
 - Check error output and inspect the changed files or diff before finishing
 - Do not claim that a check passed unless it was actually run and its result was observed
