@@ -10,6 +10,7 @@ This repository is the central source of shared project standards. Projects that
 - `project-workflow/communication.md` - how agents communicate and collaborate with the user
 - `project-workflow/development.md` - the general workflow for inspecting, changing, and verifying code
 - `writing-rules/principles/typography.md` - default preferences for user-facing text: lowercase, paragraph-ending punctuation, and hyphens instead of long dashes
+- `writing-rules/principles/interface-minimalism.md` - avoid redundant interface text and use context-aware labels
 
 ## Default principles
 
