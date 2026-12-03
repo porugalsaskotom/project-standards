@@ -8,7 +8,8 @@ This repository is the central source of shared project standards. Projects that
 
 - `AGENTS.md` - the main instructions for AI agents, including default behavior and how to apply Project Standards when creating a new project
 - `project-workflow/communication.md` - how agents communicate and collaborate with the user
-- `project-workflow/development.md` - the general workflow for inspecting, changing, and verifying code
+- `project-workflow/development.md` - the general workflow for inspecting, changing, testing, and verifying code
+- `project-workflow/architecture.md` - module boundaries, extensibility, dependencies, data contracts, and compatibility
 - `writing-rules/principles/typography.md` - default preferences for user-facing text: lowercase, paragraph-ending punctuation, and hyphens instead of long dashes
 - `writing-rules/principles/interface-minimalism.md` - avoid redundant interface text and use context-aware labels
 
@@ -28,11 +29,11 @@ This repository is the central source of shared project standards. Projects that
 When a project is created according to Project Standards, add local copies of the relevant documents:
 
 - `AGENTS.md` - tells agents to follow the local project instructions
-- `PROJECT_WORKFLOW.md` - contains the relevant communication and development workflow rules
-- `WRITING_RULES.md` - contains the applicable user-facing writing rules
+- `PROJECT_WORKFLOW.md` - contains the relevant communication, development, and architecture standards from this repository
+- `WRITING_RULES.md` - contains the applicable user-facing writing standards
 - `README.md` - explains what the project does, how its files are organized, and how to set it up
 
-Write these project documents in English by default. Local copies make the project's instructions available without requiring a live connection to this repository for every task. When shared standards change, update local copies when relevant.
+Write these project documents in English by default. Local copies make the project's instructions available without requiring the central repository to be fetched during every task. When shared standards change, update local copies when relevant.
 
 ## Project-specific exceptions
 
