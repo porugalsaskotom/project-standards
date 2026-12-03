@@ -1,43 +1,62 @@
 # Project Standards
 
-A shared baseline for creating, organizing, and developing projects with AI agents.
+A shared, adaptable baseline for creating, organizing, and developing projects with AI agents.
 
-This repository is the central source of shared project standards. Projects that use it should keep local copies of the relevant instructions so agents can work reliably without fetching this repository during every task.
+This repository is the central source of shared standards. It is not a fixed template that every project must copy in full. Select and adapt standards according to the actual purpose, structure, audience, and technical needs of each project.
+
+## How to use Project Standards
+
+When starting a project, provide its concept and, if it already exists, its GitHub repository URL. The AI agent should:
+
+1. Clarify any essential missing information
+2. Inspect the existing repository when a URL is available
+3. Read `AGENTS.md` and follow the project initialization guide
+4. Select only the standards relevant to the project
+5. Explain the selection and propose a suitable project structure and local instructions
+6. Create or modify files according to the agreed plan
+
+The project initialization process is described in [Project initialization and standard selection](project-setup/selection-guide.md).
 
 ## Documents
 
-- `AGENTS.md` - the main instructions for AI agents, including default behavior and how to apply Project Standards when creating a new project
+### Entry points and setup
+
+- `AGENTS.md` - primary instructions for AI agents, including how to start a project and apply this repository
+- `project-setup/selection-guide.md` - explains how to understand a project, select applicable standards, and prepare its local instructions
+
+### Project workflow
+
 - `project-workflow/communication.md` - how agents communicate and collaborate with the user
 - `project-workflow/development.md` - the general workflow for inspecting, changing, testing, and verifying code
 - `project-workflow/architecture.md` - module boundaries, extensibility, dependencies, data contracts, and compatibility
+
+### Writing rules
+
 - `writing-rules/principles/typography.md` - default preferences for user-facing text: lowercase, paragraph-ending punctuation, and hyphens instead of long dashes
 - `writing-rules/principles/interface-minimalism.md` - avoid redundant interface text and use context-aware labels
 
-## Default principles
+## Shared principles
 
-- Apply these standards by default whenever the user says to use or follow **Project Standards**
+- Apply these standards when the user asks to use or follow **Project Standards**
 - The user communicates with agents in Russian by default
 - Write project documentation, agent instructions, technical specifications, and code-facing documentation in English by default
-- Prefer clear, precise, unambiguous, and actionable instructions; avoid contradictions and define requirements concretely
-- Keep documentation concise but complete: include information that helps someone understand, use, or maintain the project, and avoid unnecessary detail
-- Review documentation periodically and when the project changes; remove obsolete information, consolidate duplicates, and keep a clear source of truth
-- User-facing text follows the typography principles unless the user explicitly requests another style or approves a project-specific exception
-- Keep project-specific instructions focused on genuine project needs; do not copy irrelevant rules
+- Prefer clear, precise, unambiguous, and actionable instructions
+- Keep documentation concise but complete, with a clear source of truth for each rule
+- Apply user-facing writing principles by default when relevant, unless the user requests or approves an exception
+- Keep project-specific instructions focused on genuine project needs
+- Do not impose standards or create files that do not help the project
 
-## Using these standards in a new project
+## Applying standards to individual projects
 
-When a project is created according to Project Standards, add local copies of the relevant documents:
+A project may combine several characteristics: for example, a web application may also include a backend, external integrations, data processing, and a user interface. Select standards by relevant characteristics and actual needs, not by forcing the project into one exclusive category.
 
-- `AGENTS.md` - tells agents to follow the local project instructions
-- `PROJECT_WORKFLOW.md` - contains the relevant communication, development, and architecture standards from this repository
-- `WRITING_RULES.md` - contains the applicable user-facing writing standards
-- `README.md` - explains what the project does, how its files are organized, and how to set it up
+Some principles, such as clear communication and useful documentation, are broadly applicable. More specialized guidance - such as software architecture, development workflow, interface minimalism, or typography - should be applied when the project has the corresponding concerns.
 
-Write these project documents in English by default. Local copies make the project's instructions available without requiring the central repository to be fetched during every task. When shared standards change, update local copies when relevant.
+Local project instructions should contain the rules an agent needs to work reliably in that repository. They do not need to reproduce every document in this repository. A concise local `AGENTS.md` can link to or summarize relevant guidance; add separate files only when they make project-specific work clearer or more reliable.
 
 ## Project-specific exceptions
 
-Projects may add requirements that are specific to their architecture, stack, product, or audience. They should not silently override shared defaults. Document explicit exceptions in the project's local instructions.
+Projects may add requirements that are specific to their architecture, stack, product, or audience. Document explicit exceptions in the project's local instructions. Do not silently override shared defaults.
 
 ## Connected projects
 
