@@ -44,7 +44,7 @@ When creating a new project according to Project Standards:
 
 1. Inspect the existing repository and understand its purpose, stack, structure, and conventions before changing anything
 2. Add a local `AGENTS.md` that tells AI agents which local and shared instructions to follow
-3. Add a local `PROJECT_WORKFLOW.md` containing the relevant project workflow standards from this repository
+3. Add a local `PROJECT_WORKFLOW.md` containing the relevant communication, development, and architecture standards from this repository
 4. Add a local `WRITING_RULES.md` containing the relevant user-facing writing standards from `writing-rules/`
 5. Add or maintain a concise project `README.md` describing the project, its structure, setup, and important project-specific decisions
 6. Write these project documents in English by default
@@ -54,6 +54,6 @@ Do not copy irrelevant standards or project-specific examples into a new project
 
 ## Development
 
-Follow the shared workflow in `project-workflow/development.md` and `project-workflow/communication.md`.
+Follow the shared workflow in `project-workflow/development.md`, the architecture guidance in `project-workflow/architecture.md`, and the communication guidance in `project-workflow/communication.md`.
 
 Before finishing a task, summarize what changed, what was checked, and any remaining limitations. Never report a test, build, deployment, or other verification as successful unless it was actually run and its result observed.
