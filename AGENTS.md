@@ -9,6 +9,7 @@ This repository is the central source of shared project standards. Apply these s
 - Do not make the user repeat standards that are already documented here
 - Apply shared standards by default unless the user explicitly requests a different approach or approves a project-specific exception
 - Project-specific instructions may add detail, but must not silently override shared standards
+- Do not assume every standard or every document applies to every project
 
 ## Language
 
@@ -17,7 +18,7 @@ This repository is the central source of shared project standards. Apply these s
 - Write instructions intended primarily for AI agents and developers in English by default
 - Write code comments and code-facing explanatory text in English by default
 - Keep each documentation file primarily in one language; avoid unnecessary language mixing
-- Use the language appropriate for the intended audience for user-facing product content; do not force English into an interface or product whose audience uses another language
+- Use the language appropriate to the intended audience for user-facing product content; do not force English into an interface or product whose audience uses another language
 - Follow explicit user requests or documented project-specific language requirements when they differ from these defaults
 
 ## Documentation quality
@@ -38,22 +39,23 @@ This repository is the central source of shared project standards. Apply these s
 - Ask a question only when an essential detail is missing or a decision would materially affect the result
 - Distinguish confirmed facts from assumptions, and do not claim that an action or check was completed unless it actually was
 
-## Project setup
+## Starting a new project
 
-When creating a new project according to Project Standards:
+When the user wants to start a new project using Project Standards, follow [the project initialization guide](project-setup/selection-guide.md).
 
-1. Inspect the existing repository and understand its purpose, stack, structure, and conventions before changing anything
-2. Add a local `AGENTS.md` that tells AI agents which local and shared instructions to follow
-3. Add a local `PROJECT_WORKFLOW.md` containing the relevant communication, development, and architecture standards from this repository
-4. Add a local `WRITING_RULES.md` containing the relevant user-facing writing standards from `writing-rules/`
-5. Add or maintain a concise project `README.md` describing the project, its structure, setup, and important project-specific decisions
-6. Write these project documents in English by default
-7. Keep the local copies usable without requiring the central repository to be fetched during every task
+In particular:
 
-Do not copy irrelevant standards or project-specific examples into a new project. Adapt only what is necessary while preserving the meaning of shared rules.
+- Confirm that you understand the project concept and know which repository to work with
+- If the project concept is missing or too vague to guide the work, ask the user what they want to create and what it should do; do not invent the concept
+- If no repository URL or repository context is available, ask whether a GitHub repository already exists. If it does, request the link. If it does not, continue with project planning without assuming a repository exists
+- Do not ask for information that the user has already provided or that can be established by inspecting the repository
+- Once the information is sufficient, inspect the project and select only the relevant standards
+- Before creating files or making implementation changes, briefly confirm your understanding, identify the selected standards, and explain why they fit the project
+- Present the proposed project structure and local instructions for agreement when the user has asked to plan first or when the choices are consequential
+- Do not create a collection of standard documents merely to match a template; create local instructions only when they provide useful guidance for this project
 
 ## Development
 
-Follow the shared workflow in `project-workflow/development.md`, the architecture guidance in `project-workflow/architecture.md`, and the communication guidance in `project-workflow/communication.md`.
+Follow the shared workflow in `project-workflow/development.md`, the architecture guidance in `project-workflow/architecture.md`, and the communication guidance in `project-workflow/communication.md` when they are relevant to the task.
 
 Before finishing a task, summarize what changed, what was checked, and any remaining limitations. Never report a test, build, deployment, or other verification as successful unless it was actually run and its result observed.
