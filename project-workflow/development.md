@@ -48,6 +48,20 @@ These standards provide a project-independent baseline for making and reviewing 
 - Do not claim that a check passed unless it was actually run and its result was observed
 - If verification is incomplete, state what was not checked and why
 
+## Default Git workflow
+
+Unless the user or the project explicitly requires another process, use a direct-to-default-branch workflow:
+
+1. Work directly on the repository's default branch (normally `main`); do not create a feature branch
+2. Make the smallest focused changes needed for the task
+3. Prepare and inspect the complete diff against the current default branch before committing
+4. Review every changed line for correctness, scope, accidental edits, and consistency with the existing project
+5. Run the relevant checks and resolve any issues found before committing
+6. Commit the reviewed changes directly to the default branch; do not create a pull request
+7. Keep commits as the project's change history and convenient rollback points; do not rewrite published history or force-push
+8. After the commit, verify any relevant automated build or deployment when the project uses one; report only results that were actually observed
+
+A different workflow, such as feature branches and pull requests, should be used only when the user explicitly requests it or the project has a documented requirement for it. Repository-specific instructions may clarify the direct workflow but should not silently replace this shared default.
 ## Scope and delivery
 
 - Do not deploy, publish, release, delete important data, or perform other externally visible or destructive actions unless the user requested them or clearly authorized them
