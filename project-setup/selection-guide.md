@@ -89,7 +89,18 @@ Do not automatically create `PROJECT_WORKFLOW.md`, `WRITING_RULES.md`, or other 
 
 When useful, local instructions may summarize or adapt shared standards. Preserve their meaning, avoid unnecessary duplication, and keep the local repository understandable without requiring the agent to rediscover the entire central repository on every task.
 
-## 5. Explain the selection before making changes
+## 5. Prepare local standards and inheritance
+
+When a project needs local guidance for a topic covered by a shared standard, follow [Local standards and shared inheritance](local-standards.md).
+
+- Use the same relative path and filename as the shared document when practical
+- Include a direct link to the shared source near the beginning of each local counterpart
+- Keep local content focused on project-specific additions, clarifications, and explicit exceptions
+- Do not create empty files or copy the entire shared standards structure
+- Ensure the project's local `AGENTS.md` tells agents to read both the local counterpart and its shared source
+- If no local counterpart is needed, apply the relevant shared standard directly
+
+## 6. Explain the selection before making changes
 
 Once the project is sufficiently understood and the relevant standards have been reviewed, briefly confirm the plan with the user before creating files or starting implementation.
 
@@ -109,7 +120,7 @@ For a software project, identify the applicable architecture and development gui
 
 Do not claim that a standard has been applied until its relevant guidance has actually been reviewed and incorporated into the plan.
 
-## 6. Proceed according to the agreed workflow
+## 7. Proceed according to the agreed workflow
 
 After the user approves the plan, create or update the proposed files in the repository if access and permissions allow.
 
