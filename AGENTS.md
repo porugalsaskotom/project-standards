@@ -39,9 +39,15 @@ This repository is the central source of shared project standards. Apply these s
 - Ask a question only when an essential detail is missing or a decision would materially affect the result
 - Distinguish confirmed facts from assumptions, and do not claim that an action or check was completed unless it actually was
 
+## Local standards and inheritance
+
+Follow [the local standards and shared inheritance guide](project-setup/local-standards.md) when preparing or maintaining project-specific instructions. Local counterparts should mirror the relative path and filename of their shared source when practical, link directly to that source, and contain only useful project-specific additions or explicit exceptions.
+
+A project's local `AGENTS.md` must tell agents to read both the relevant local counterpart and its linked shared source. A link alone does not load or apply a standard; agents must actually consult the source.
+
 ## Starting a new project
 
-When the user wants to start a new project using Project Standards, follow [the project initialization guide](project-setup/selection-guide.md).
+When the user wants to start a new project using Project Standards, follow [the project initialization guide](project-setup/selection-guide.md) and [the local standards and shared inheritance guide](project-setup/local-standards.md).
 
 In particular:
 
