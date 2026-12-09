@@ -23,6 +23,7 @@ The project initialization process is described in [Project initialization and s
 
 - `AGENTS.md` - primary instructions for AI agents, including how to start a project and apply this repository
 - `project-setup/selection-guide.md` - explains how to understand a project, select applicable standards, and prepare its local instructions
+- `project-setup/local-standards.md` - defines how local project standards inherit from and extend shared standards
 
 ### Project workflow
 
@@ -52,7 +53,7 @@ A project may combine several characteristics: for example, a web application ma
 
 Some principles, such as clear communication and useful documentation, are broadly applicable. More specialized guidance - such as software architecture, development workflow, interface minimalism, or typography - should be applied when the project has the corresponding concerns.
 
-Local project instructions should contain the rules an agent needs to work reliably in that repository. They do not need to reproduce every document in this repository. A concise local `AGENTS.md` can link to or summarize relevant guidance; add separate files only when they make project-specific work clearer or more reliable.
+Local project instructions should contain the rules an agent needs to work reliably in that repository. They do not need to reproduce every document in this repository. Follow the [local standards and shared inheritance guide](project-setup/local-standards.md): create selective local counterparts using the same relative paths and filenames as their shared sources when useful, link each counterpart to its shared source, and keep local content focused on project-specific additions and explicit exceptions. A local `AGENTS.md` must instruct agents to read both the local counterpart and its shared source.
 
 ## Project-specific exceptions
 
