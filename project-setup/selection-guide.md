@@ -122,6 +122,8 @@ Do not claim that a standard has been applied until its relevant guidance has ac
 
 ## 7. Proceed according to the agreed workflow
 
+Use the shared [Development workflow](../project-workflow/development.md) for repository changes. By default, work directly on the repository's default branch (usually `main` or `master`), commit changes there, and do not create feature branches or pull requests. Use another Git workflow only when the user explicitly requests it.
+
 After the user approves the plan, create or update the proposed files in the repository if access and permissions allow.
 
 If the user explicitly asks to proceed without a separate planning approval, follow that instruction while still clarifying essential missing information and explaining consequential assumptions.
