@@ -61,10 +61,10 @@ Unless the user or the project explicitly requires another process, use a direct
 7. Keep commits as the project's change history and convenient rollback points; do not rewrite published history or force-push
 8. After the commit, verify any relevant automated build or deployment when the project uses one; report only results that were actually observed
 
-A different workflow, such as feature branches and pull requests, should be used only when the user explicitly requests it or the project has a documented requirement for it. Repository-specific instructions may clarify the direct workflow but should not silently replace this shared default.
+A different workflow, such as feature branches and pull requests, should be used only when the user explicitly requests it. A project-specific workflow may differ only when it is clearly documented and authorized by the user.
 ## Scope and delivery
 
 - Do not deploy, publish, release, delete important data, or perform other externally visible or destructive actions unless the user requested them or clearly authorized them
-- Do not commit or push changes unless the user requested that workflow or it is an established, explicit project instruction
+- Follow the default direct-to-default-branch Git workflow above; committing the requested changes is part of the normal development workflow
 - Report the files or areas changed, the verification performed, and any remaining limitations
 - Keep the final explanation concise and understandable
