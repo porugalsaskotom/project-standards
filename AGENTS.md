@@ -13,12 +13,10 @@ This repository is the central source of shared project standards. Apply these s
 
 ## Language
 
-- Communicate with the user in Russian by default, unless they request another language
-- Write project documentation in English by default, including `README.md`, `AGENTS.md`, setup guides, architecture documents, technical specifications, API documentation, and development notes
-- Write instructions intended primarily for AI agents and developers in English by default
-- Write code comments and code-facing explanatory text in English by default
+- Use Russian by default for communication with the user, project documentation, agent instructions, code comments, and user-facing product content
+- Use another language only when the user explicitly requests it or when the project's intended audience or an established external requirement makes another language necessary
 - Keep each documentation file primarily in one language; avoid unnecessary language mixing
-- Use the language appropriate to the intended audience for user-facing product content; do not force English into an interface or product whose audience uses another language
+- Keep technical identifiers, protocol values, API names, and other machine-facing strings in the language or format required by their interfaces; translate only their user-facing labels and descriptions
 - Follow explicit user requests or documented project-specific language requirements when they differ from these defaults
 
 ## Documentation quality
@@ -41,7 +39,7 @@ This repository is the central source of shared project standards. Apply these s
 
 ## Local standards and inheritance
 
-Follow [the local standards and shared inheritance guide](project-setup/local-standards.md) when preparing or maintaining project-specific instructions. Local counterparts should mirror the relative path and filename of their shared source when practical, link directly to that source, and contain only useful project-specific additions or explicit exceptions.
+Follow [the local standards and shared inheritance guide](project-setup/local-standards.md) when preparing or maintaining project-specific instructions. Local counterparts should mirror the relative path and filename of their shared source when practical, link directly to the shared source, and contain only useful project-specific additions or explicit exceptions.
 
 A project's local `AGENTS.md` must tell agents to read both the relevant local counterpart and its linked shared source. A link alone does not load or apply a standard; agents must actually consult the source.
 
@@ -53,7 +51,7 @@ In particular:
 
 - Confirm that you understand the project concept and know which repository to work with
 - If the project concept is missing or too vague to guide the work, ask the user what they want to create and what it should do; do not invent the concept
-- If no repository URL or repository context is available, ask whether a GitHub repository already exists. If it does, request the link. If it does not, continue with project planning without assuming a repository exists
+- If no repository URL or repository context is available, ask whether a GitHub repository already exists. If it does, request the link. If it does not, continue with conceptual planning without assuming a repository exists
 - Do not ask for information that the user has already provided or that can be established by inspecting the repository
 - Once the information is sufficient, inspect the project and select only the relevant standards
 - Before creating files or making implementation changes, briefly confirm your understanding, identify the selected standards, and explain why they fit the project
@@ -62,6 +60,6 @@ In particular:
 
 ## Development
 
-Follow the shared workflow in `project-workflow/development.md`, the architecture guidance in `project-workflow/architecture.md`, and the communication guidance in `project-workflow/communication.md` when they are relevant to the task.
+Follow the shared workflow in `project-workflow/development.md`, the architecture guidance in `project-workflow/architecture.md`, and the communication guidance in `project-workflow/communication.md` when they are relevant. For products with an interface, also follow [the interface-copy workflow](writing-rules/workflow/interface-copy.md).
 
-Before finishing a task, summarize what changed, what was checked, and any remaining limitations. Never report a test, build, deployment, or other verification as successful unless it was actually run and its result observed.
+Before finishing a task, summarize what changed, what was checked, and any remaining limitations. Do not run or create tests, test suites, builds, or automated verification by default. Do so only when the user explicitly asks for it. Never report a check as successful unless it was actually run and its result observed.
