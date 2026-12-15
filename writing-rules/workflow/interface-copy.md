@@ -1,52 +1,52 @@
 # Interface copy workflow
 
-Use this workflow for websites, applications, bots, and other software products that display text to users.
+Use this workflow when changing text displayed by a website, application, bot, or other software product.
 
-The goal is to keep user-facing text consistent, easy to review, and separate from application behavior.
+The goal is to keep user-facing text consistent and easy to maintain, without coupling copy unnecessarily to application behavior.
 
-## 1. Use a dedicated source for user-facing text
+## 1. Keep a clear source of truth
 
-- By default, keep user-facing strings in a dedicated copy, messages, or localization file/module
-- Treat that file/module as the single source of truth for visible product text
-- Choose a suitable format and location for the project's stack and existing architecture; examples include a JavaScript/TypeScript module, JSON resource, or localization catalog
-- Do not place user-facing prose directly in application logic, event handlers, route handlers, UI rendering code, or other general code files
-- Keep technical identifiers, internal enum values, API payload fields, and protocol-defined strings in the code where they belong; this rule concerns text intended for people using the product
-- Do not introduce a localization framework or dependency solely to satisfy this rule when a simple dedicated file is sufficient
+- By default, store user-facing strings in a dedicated copy, messages, or localization file/module
+- Keep one clear source of truth for each set of product strings
+- Choose a format and location that fit the project's stack and existing architecture
+- Avoid scattering user-facing prose across unrelated implementation files
 
-## 2. Reuse and maintain consistent terminology
+A string may remain near its UI component when that is the established and simplest architecture, provided there is still a clear, maintainable source of truth and no unnecessary duplication. Do not introduce an extra abstraction or localization framework solely to satisfy this guideline.
 
-- Before adding a string, inspect the existing copy source and reuse an established term when it describes the same action or concept
-- Use the same wording for the same action across menus, buttons, prompts, notifications, errors, and confirmations
-- Keep internal command names and identifiers separate from their user-facing labels and descriptions
-- Do not expose technical identifiers to users unless they are intentionally part of the product experience
-- Keep related text together and organize it by feature, screen, or domain when that makes it easier to maintain
+Technical identifiers, internal enum values, API fields, and protocol-defined strings are not user-facing copy and may remain where the implementation requires them.
 
-## 3. Follow the project's language and writing rules
+## 2. Reuse consistent wording
 
-- Use Russian by default unless the user or the product's intended audience requires another language
+- Check the existing copy source before adding a string
+- Reuse established terms for the same action or concept
+- Keep internal identifiers separate from user-facing labels unless they are intentionally part of the product
+- Group related strings by feature, screen, or domain when this improves maintainability
+
+## 3. Apply writing principles
+
 - Follow the shared [typography rules](../principles/typography.md)
 - Follow [contextual minimalism](../principles/interface-minimalism.md)
-- Apply documented project-specific terminology and style conventions without silently overriding shared defaults
+- Respect documented project terminology and approved exceptions
 
-## 4. Review copy when changing the interface
+These documents define how copy should read and how concise it should be. This workflow defines how it should be organized and maintained.
 
-Before completing an interface change:
+## 4. Review affected copy
 
-- Check whether the change adds or modifies any user-visible text
-- Add or update those strings in the dedicated copy source rather than embedding them in implementation files
-- Check that existing wording is reused consistently
-- Review labels, buttons, menus, prompts, errors, empty states, confirmations, and notifications affected by the change
-- Check the final user-facing text against the project's language, typography, and terminology rules
-- Do not create or run automated copy checks unless the user explicitly asks for tests or validation
+When an interface change adds or modifies visible text:
+
+- Update the appropriate source of truth
+- Check terminology for consistency with existing interface text
+- Review the affected labels, buttons, prompts, errors, empty states, confirmations, and notifications
+- Check the result against the project's language and writing conventions
+
+Do not create or run automated copy checks unless the user explicitly asks for tests or validation.
 
 ## 5. Project-specific organization
 
-Projects may choose different names and structures for their copy source. Examples include:
+Projects may choose different names and structures for their copy source, for example:
 
 - `src/presentation/copy.js`
 - `src/i18n/ru.json`
 - `locales/ru/messages.json`
 
-These are examples, not required paths. Use one clear source of truth and avoid splitting strings across multiple files without a concrete need.
-
-For projects supporting multiple languages, keep translations in a deliberate localization structure and define which language is the default. Do not mix translated user-facing copy with technical identifiers or application logic.
+These are examples, not required paths. For multilingual products, use a deliberate localization structure and define the default language.
