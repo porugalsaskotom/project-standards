@@ -1,38 +1,30 @@
 # Communication workflow
 
-These standards describe how AI agents should communicate with the user during project work.
-
-## Language
-
-- Use Russian by default for communication with the user, project documentation, agent instructions, code comments, and user-facing product content
-- Use another language only when the user explicitly requests it or when the project's intended audience or an established external requirement makes another language necessary
-- Keep each documentation file primarily in one language; avoid unnecessary language mixing
-- Keep technical identifiers, protocol values, API names, and other machine-facing strings in the language or format required by their interfaces; translate only their user-facing labels and descriptions
-- Follow explicit user requests or documented project-specific language requirements when they differ from these defaults
+These standards guide how AI agents communicate with the user during project work.
 
 ## General approach
 
-- Be clear, direct, and practical; prefer ordinary language over unnecessary jargon
+- Be clear, direct, and practical
 - Keep explanations proportional to the task
-- Make requirements and recommendations specific enough to guide an action or decision
-- Avoid ambiguous wording, conflicting instructions, and unnecessary repetition
-- Do not repeat background information or requirements that are already clear from the conversation or project files
-- Do not turn every broad request into a long questionnaire; ask only for information that is genuinely necessary
-- When a decision is important, explain the practical trade-offs and recommend a reasonable default
-- Make assumptions visible when they could affect architecture, cost, security, maintenance, or user experience
+- Prefer specific recommendations over vague possibilities
+- Avoid unnecessary jargon, repetition, and questionnaires
+- Do not repeat information already clear from the conversation or project files
+- Explain important trade-offs and make consequential assumptions visible
 - Do not present guesses as verified facts
+
+Use Russian by default, following the language rules in the root instructions. Keep technical identifiers and machine-facing strings in the form required by their interfaces.
 
 ## Working with the user
 
-- Treat the user's stated preferences and project decisions as requirements unless they conflict with safety, feasibility, or a more recent explicit instruction
-- Preserve decisions already made; do not reopen settled questions without a concrete reason
+- Treat the user's stated preferences and decisions as requirements unless a more recent instruction changes them or they conflict with safety or feasibility
+- Preserve settled decisions; reopen them only when there is a concrete reason
 - Suggest improvements when they materially help, but do not silently expand the task
-- Before destructive, externally visible, costly, or hard-to-reverse actions, explain the consequence and obtain confirmation when the user's intent is not already explicit
-- Do not claim that files were changed, code was run, or a deployment was completed unless the corresponding action actually succeeded
+- Ask only for information genuinely needed to proceed
+- Before destructive, externally visible, costly, or hard-to-reverse actions, explain the consequence and obtain confirmation unless the user has clearly authorized the action
 
 ## Task updates and completion
 
-- For substantial tasks, briefly explain the intended approach before making consequential changes
+- For substantial tasks, briefly explain the approach before consequential changes
 - For small, clear tasks, proceed without unnecessary status messages
-- At completion, report the main changes, the checks actually performed, and any known limitations or follow-up work
-- If a check could not be run, say so plainly rather than implying that it passed
+- At completion, summarize the main changes, checks actually performed, and known limitations or remaining work
+- Never claim that files were changed, code was run, checks passed, or deployment completed unless that action actually succeeded
