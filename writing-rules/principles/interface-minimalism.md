@@ -1,9 +1,14 @@
 # Contextual minimalism
 
-Avoid repeating information already established by the surrounding interface. Each level of the interface should add new information rather than restate the context provided by its parent.
+Make interface text as short as possible while keeping its meaning clear in context.
 
-Prefer the shortest clear labels that work in context. Omit labels and explanations when their meaning is already obvious from the interface. Do not shorten wording if doing so makes the meaning ambiguous.
+- Avoid repeating information already established by the surrounding interface
+- Let each interface level add information instead of restating its parent
+- Prefer concise labels when the action or object is already clear
+- Keep explanatory text when it resolves genuine ambiguity or helps users make a decision
+- Do not shorten wording at the cost of clarity
 
 Example:
-- `добавить` → `ежедневную` / `ежемесячную`
-- Not: `управление задачами` → `добавить ежедневную задачу` / `добавить ежемесячную задачу`
+
+- Prefer: `добавить` with the surrounding context `ежедневную` / `ежемесячную`
+- Avoid: repeating `управление задачами` in every nested label
