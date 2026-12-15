@@ -34,16 +34,17 @@ Use this workflow when changing code. Follow the project's existing architecture
 
 ## Tests and verification
 
-By default, do not write or add tests, and do not run existing tests. Do not create test suites, testing infrastructure, build checks, linters, CI workflows, or other automated verification. Do these only when the user explicitly asks for them or gives a different instruction.
+These are defaults, not universal restrictions. Follow any more specific project instructions or the user's direct instructions when they differ.
 
-When the user requests tests or verification:
+By default, do not write or add tests, and do not run existing tests. Do not create test suites, testing infrastructure, build checks, linters, CI workflows, or other automated verification. Do these only when the user explicitly asks for them or the project-specific instructions require them. Do not ask the user for confirmation when the applicable project rules already determine whether verification should be performed.
 
-- Agree on the scope first if it is not clear
+When tests or verification are required or requested:
+
 - Choose checks proportionate to the change
 - Report exactly what was run and what the result showed
 - Never claim a check passed unless it was actually run and its result was observed
 
-If verification was not requested or was not performed, state that plainly when relevant.
+Do not routinely list checks that were not run. Mention an omitted check only when it is materially relevant to understanding a limitation, risk, or incomplete task.
 
 ## Default Git workflow
 
@@ -56,8 +57,17 @@ By default, work directly on `main`. Do not create feature branches or pull requ
 5. Do not rewrite published history or force-push
 6. Do not deploy, publish, or release unless the user requested it or clearly authorized it
 
+## Communication and reporting
+
+- Treat these workflow rules as defaults. More specific project instructions take precedence for that project; the user's direct instructions in the current task take precedence over both
+- Do not ask the user to reconfirm a default that is already established by these rules or the project's instructions
+- Keep progress and completion reports concise and focused on what changed, where, and the resulting commit when applicable
+- Do not routinely add boilerplate disclaimers about tests, linters, builds, deployment, or other actions that were not performed
+- Explicitly communicate material problems, limitations, risks, or decisions that need the user's input
+- Be precise about what was actually done; never imply that an action or verification occurred when it did not
+
 ## Delivery
 
-- Report the main files or areas changed and any remaining limitations
+- Report the main files or areas changed and any remaining material limitations
 - Keep the final explanation concise and understandable
 - Do not deploy, publish, release, or perform destructive actions without authorization
