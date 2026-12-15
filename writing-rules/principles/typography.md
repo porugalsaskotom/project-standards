@@ -4,6 +4,12 @@ These are the default writing preferences for all user-facing text in projects t
 
 Unless the user explicitly requests a different style or approves a documented project-specific exception, apply these rules by default.
 
+## Language
+
+- Use Russian as the default language for user-facing product content
+- Use another language only when the user explicitly requests it or when the product's intended audience or an established external requirement makes another language necessary
+- Keep technical identifiers and machine-facing values unchanged; provide Russian user-facing labels and descriptions for them
+
 ## Letter case
 
 - Use lowercase letters throughout user-facing content
@@ -37,6 +43,7 @@ These are content-writing conventions, not rules for source code, code comments,
 ## Practical review
 
 Before finishing user-facing copy, check:
+- user-facing text uses Russian unless a documented language exception applies
 - user-facing text is lowercase, except for documented or technically necessary exceptions
 - sentences have normal punctuation internally, but paragraphs do not end with a full stop
 - no typographic long dash is used
