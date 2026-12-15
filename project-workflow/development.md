@@ -47,17 +47,14 @@ If verification was not requested or was not performed, state that plainly when 
 
 ## Default Git workflow
 
-Unless the user or project explicitly requires another process:
+By default, work directly on `main`. Do not create feature branches or pull requests unless the user explicitly requests a different workflow or an authorized, documented project-specific exception applies.
 
-1. Work directly on the default branch, normally `main`; do not create a feature branch
-2. Make the smallest focused changes needed
-3. Inspect the complete diff against the current default branch
-4. Review changed content for correctness, scope, accidental edits, and consistency
-5. Commit the requested changes directly to the default branch; do not create a pull request
-6. Do not rewrite published history or force-push
-7. Do not deploy, publish, or release unless the user requested it or clearly authorized it
-
-A different workflow should be used only when the user explicitly requests it or a clearly documented project-specific process requires it.
+1. Make the smallest focused changes needed
+2. Inspect the complete diff against the current `main`
+3. Review changed content for correctness, scope, accidental edits, and consistency
+4. Commit the requested changes directly to `main`
+5. Do not rewrite published history or force-push
+6. Do not deploy, publish, or release unless the user requested it or clearly authorized it
 
 ## Delivery
 
