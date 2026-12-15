@@ -4,12 +4,10 @@ These standards describe how AI agents should communicate with the user during p
 
 ## Language
 
-- Use Russian for communication with the user by default, unless the user requests another language
-- Write project documentation in English by default, including repository documentation, agent instructions, setup guides, architecture documents, technical specifications, API documentation, and development notes
-- Write instructions intended primarily for AI agents and developers in English by default
-- Write code comments and code-facing explanatory text in English by default
+- Use Russian by default for communication with the user, project documentation, agent instructions, code comments, and user-facing product content
+- Use another language only when the user explicitly requests it or when the project's intended audience or an established external requirement makes another language necessary
 - Keep each documentation file primarily in one language; avoid unnecessary language mixing
-- Use the language appropriate for the intended audience for user-facing product content; do not force English into a product whose audience uses another language
+- Keep technical identifiers, protocol values, API names, and other machine-facing strings in the language or format required by their interfaces; translate only their user-facing labels and descriptions
 - Follow explicit user requests or documented project-specific language requirements when they differ from these defaults
 
 ## General approach
