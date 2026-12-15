@@ -30,7 +30,7 @@ These standards provide a project-independent baseline for making and reviewing 
 - Write requirements and instructions in clear, precise, unambiguous, and actionable language
 - Keep documentation concise while preserving all information needed to understand, use, develop, and maintain the project
 - Avoid duplicating the same information across files; maintain one canonical source for each rule or topic and link to it where useful
-- When adding or changing information, review the surrounding documentation and integrate the update into the appropriate section
+- When adding or changing information, review the surrounding documentation and integrate the change into the appropriate section
 - Periodically review relevant documentation, especially after significant project changes
 - Remove or revise information that is obsolete, redundant, contradictory, or no longer useful
 - Do not shorten documentation at the expense of essential context, constraints, or operational steps
@@ -38,33 +38,33 @@ These standards provide a project-independent baseline for making and reviewing 
 
 ## Verification
 
-- Identify which existing behavior could be affected by the change
-- Run relevant tests, checks, builds, or validation steps when available and practical
-- Test domain rules and application use cases independently from interfaces or external services where practical
-- Include boundary conditions, invalid input, and regression scenarios for behavior that could be affected
-- When data formats or persisted records change, test migration behavior and compatibility with existing data
-- For projects without automated tests, perform reasonable manual or static checks
-- Check error output and inspect the changed files or diff before finishing
-- Do not claim that a check passed unless it was actually run and its result was observed
-- If verification is incomplete, state what was not checked and why
+Verification is opt-in by default. Do not create, run, configure, or expand tests, test suites, build checks, linters, automated validation, or other verification workflows unless the user explicitly asks for them.
+
+- Do not add tests alongside a feature by default
+- Do not run existing tests or build commands by default
+- Do not introduce testing frameworks, CI checks, or validation infrastructure without explicit user approval
+- If the user asks for verification, first agree on an appropriate scope when the choice is not obvious
+- When verification is requested, identify the behavior that could be affected and use checks proportionate to the task
+- Never claim that a check passed unless it was actually run and its result was observed
+- State clearly when verification was not requested or was not performed
 
 ## Default Git workflow
 
 Unless the user or the project explicitly requires another process, use a direct-to-default-branch workflow:
 
 1. Work directly on the repository's default branch (normally `main`); do not create a feature branch
-2. Make the smallest focused changes needed for the task
-3. Prepare and inspect the complete diff against the current default branch before committing
-4. Review every changed line for correctness, scope, accidental edits, and consistency with the existing project
-5. Run the relevant checks and resolve any issues found before committing
-6. Commit the reviewed changes directly to the default branch; do not create a pull request
-7. Keep commits as the project's change history and convenient rollback points; do not rewrite published history or force-push
-8. After the commit, verify any relevant automated build or deployment when the project uses one; report only results that were actually observed
+2. Make the smallest focused changes needed
+3. Inspect the complete diff against the current default branch
+4. Review changed content for correctness, scope, accidental edits, and consistency with the existing project
+5. Commit the requested changes directly to the default branch; do not create a pull request
+6. Keep commits as the project's change history and convenient rollback points; do not rewrite published history or force-push
+7. Do not deploy, publish, or release unless the user requested it or clearly authorized it
 
 A different workflow, such as feature branches and pull requests, should be used only when the user explicitly requests it. A project-specific workflow may differ only when it is clearly documented and authorized by the user.
+
 ## Scope and delivery
 
 - Do not deploy, publish, release, delete important data, or perform other externally visible or destructive actions unless the user requested them or clearly authorized them
 - Follow the default direct-to-default-branch Git workflow above; committing the requested changes is part of the normal development workflow
-- Report the files or areas changed, the verification performed, and any remaining limitations
+- Report the files or areas changed and any remaining limitations
 - Keep the final explanation concise and understandable
