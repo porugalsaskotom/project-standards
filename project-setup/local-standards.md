@@ -1,66 +1,67 @@
 # Local standards and shared inheritance
 
-This document defines how projects should use Project Standards without copying the entire standards repository.
+This document defines how projects use Project Standards without copying the entire repository.
 
-## 1. Shared standards are the canonical baseline
+## 1. Shared standards are the baseline
 
-The Project Standards repository is the canonical source for shared principles and workflows. A project should select only the standards relevant to its purpose, audience, architecture, and actual needs.
+Project Standards is the canonical source for shared principles and workflows. Select only the documents relevant to a project's purpose, audience, architecture, and actual needs.
 
-Projects do not need to copy every shared document or reproduce the full directory tree.
+A project does not need to copy every shared document or reproduce the full directory tree.
 
 ## 2. Local standards extend the shared structure
 
-When a project needs project-specific guidance for a topic that already has a shared standard, its local document should use the same relative path and filename as the shared document whenever practical.
+When a project needs topic-specific guidance, use the same relative path and filename as the shared document whenever practical.
 
 For example:
 
 ```text
-Project Standards:
-writing-rules/
-  principles/
-    typography.md
-    interface-minimalism.md
+Shared:
+writing-rules/principles/typography.md
 
-Project repository:
-writing-rules/
-  principles/
-    typography.md
+Project:
+writing-rules/principles/typography.md
 ```
 
-The local structure is a selective mirror, not a required full copy of the shared repository. Create a local counterpart only when it adds useful project-specific guidance.
+The local structure is a selective mirror. Create a local counterpart only when it adds useful project-specific guidance.
 
-## 3. Link every local counterpart to its shared source
+## 3. Link local counterparts to their shared source
 
-Each local standard that extends or overrides a shared standard must include a direct link to the corresponding shared document near the beginning of the file.
+Each local standard that extends or makes an exception to a shared standard must link to the corresponding shared document near the beginning.
 
-The local document should explain that it supplements the shared source and contains only project-specific additions, clarifications, or explicit exceptions. Avoid copying the full shared standard into the local file.
+Keep the local document focused on project-specific additions, clarifications, or exceptions. Do not copy the full shared standard into it.
 
-This link makes the source relationship visible even when an agent opens the local document directly.
+## 4. Loading and applying standards
 
-## 4. Agent loading and precedence
+When working on a topic:
 
-The project's local `AGENTS.md` must explain the inheritance workflow. When working on a topic:
+1. Read the relevant local standard, if one exists.
+2. Read the corresponding shared standard linked from it. If there is no local counterpart, locate and read the shared standard directly.
+3. Apply the shared standard together with valid local additions and exceptions.
 
-1. Read the relevant local standard if one exists.
-2. Read the corresponding shared standard linked from that local file, or locate it in the Project Standards repository if no local counterpart exists.
-3. Apply the shared standard together with the local additions.
-4. Treat local standards as project-specific extensions, not silent replacements of shared principles.
-5. Follow an explicit local exception only when it is clearly documented and authorized for that project.
+A link alone does not mean the shared source has been read. Project instructions must tell agents to consult it, and agents must actually open the relevant document before making decisions governed by it.
 
-A link alone does not guarantee that an agent has read the shared source. The local `AGENTS.md` must instruct agents to consult it, and agents must actually open the relevant source before making decisions governed by it.
+## 5. Precedence and exceptions
 
-## 5. Three local-standard states
+Resolve conflicts in this order:
 
-A project may use a shared standard in one of three ways:
+1. **Current user instruction:** an explicit instruction for the current task takes precedence for that task.
+2. **Authorized project exception:** a clearly documented project-specific exception applies within that project.
+3. **Shared standard:** otherwise, the shared standard is the default.
 
-- **Inherited:** no local counterpart exists; the shared standard applies directly.
-- **Extended:** a local counterpart adds project-specific details while retaining the shared baseline.
-- **Overridden:** a local counterpart documents an intentional, authorized exception to a shared principle.
+A local document does not automatically override a shared standard. An exception must be explicit, documented, and authorized by the user. Agents must not invent or infer exceptions.
 
-Do not create empty local files merely to represent inherited standards. Document exceptions clearly and narrowly.
+## 6. Local-standard states
 
-## 6. Maintenance
+A project may:
 
-When a shared standard changes, review projects with local counterparts to determine whether their extensions or exceptions remain compatible. Do not overwrite local files automatically; reconcile changes while preserving valid project-specific requirements.
+- **Inherit** a shared standard directly when no local counterpart is needed
+- **Extend** it with project-specific details while retaining the shared baseline
+- **Override** a specific part through a documented, authorized exception
 
-Keep one canonical source for each shared rule. Use links rather than duplicating shared text wherever possible.
+Do not create empty local files merely to represent inherited standards. Keep exceptions narrow and explain what they change.
+
+## 7. Maintenance
+
+When a shared standard changes, review relevant local counterparts for compatibility. Reconcile changes while preserving valid project-specific requirements; do not overwrite local files automatically.
+
+Keep one canonical source for each shared rule. Prefer links over duplicated text.
