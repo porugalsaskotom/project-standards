@@ -28,19 +28,19 @@ The project initialization process is described in [Project initialization and s
 ### Project workflow
 
 - `project-workflow/communication.md` - how agents communicate and collaborate with the user
-- `project-workflow/development.md` - the general workflow for inspecting, changing, testing, and verifying code
+- `project-workflow/development.md` - the general workflow for inspecting and changing code, with verification performed only when requested
 - `project-workflow/architecture.md` - module boundaries, extensibility, dependencies, data contracts, and compatibility
 
 ### Writing rules
 
 - `writing-rules/principles/typography.md` - default preferences for user-facing text: lowercase, paragraph-ending punctuation, and hyphens instead of long dashes
 - `writing-rules/principles/interface-minimalism.md` - avoid redundant interface text and use context-aware labels
+- `writing-rules/workflow/interface-copy.md` - how to organize, add, reuse, and review user-facing interface text
 
 ## Shared principles
 
 - Apply these standards when the user asks to use or follow **Project Standards**
-- The user communicates with agents in Russian by default
-- Write project documentation, agent instructions, technical specifications, and code-facing documentation in English by default
+- Russian is the default language for communication, project documentation, and user-facing product content unless the user or the project's target audience requires another language
 - Prefer clear, precise, unambiguous, and actionable instructions
 - Keep documentation concise but complete, with a clear source of truth for each rule
 - Apply user-facing writing principles by default when relevant, unless the user requests or approves an exception
@@ -51,7 +51,7 @@ The project initialization process is described in [Project initialization and s
 
 A project may combine several characteristics: for example, a web application may also include a backend, external integrations, data processing, and a user interface. Select standards by relevant characteristics and actual needs, not by forcing the project into one exclusive category.
 
-Some principles, such as clear communication and useful documentation, are broadly applicable. More specialized guidance - such as software architecture, development workflow, interface minimalism, or typography - should be applied when the project has the corresponding concerns.
+Some principles, such as clear communication and useful documentation, are broadly applicable. More specialized guidance - such as software architecture, development workflow, interface minimalism, typography, or interface-copy organization - should be applied when the project has the corresponding concerns.
 
 Local project instructions should contain the rules an agent needs to work reliably in that repository. They do not need to reproduce every document in this repository. Follow the [local standards and shared inheritance guide](project-setup/local-standards.md): create selective local counterparts using the same relative paths and filenames as their shared sources when useful, link each counterpart to its shared source, and keep local content focused on project-specific additions and explicit exceptions. A local `AGENTS.md` must instruct agents to read both the local counterpart and its shared source.
 
