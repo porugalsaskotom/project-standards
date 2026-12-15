@@ -1,70 +1,66 @@
 # Development workflow
 
-These standards provide a project-independent baseline for making and reviewing code changes. Follow the project's existing architecture and documented conventions where they are more specific.
+Use this workflow when changing code. Follow the project's existing architecture and more specific local conventions.
 
 ## Before changing code
 
-- Inspect the relevant files and understand the existing structure before editing
-- Read the project's `README.md`, `AGENTS.md`, and other relevant local instructions
+- Inspect the relevant files and understand the existing structure
+- Read the project's `README.md`, `AGENTS.md`, and relevant local instructions
 - Identify the smallest change that fully addresses the task
 - Preserve existing behavior and compatibility unless the user asks to change them
-- If the requested change has significant architectural, security, cost, or maintenance implications, explain the options before committing to an approach
-- Before introducing a new pattern, abstraction, or dependency, check whether the project already has an established mechanism for the same purpose
+- Check for an existing pattern before introducing a new abstraction, dependency, or tool
+- Explain significant architectural, security, cost, or maintenance trade-offs before choosing an approach
 
 ## Making changes
 
-- Keep changes focused on the requested task
-- Avoid unrelated refactoring, formatting churn, and speculative features
-- Reuse the project's existing patterns and dependencies where practical
-- Do not introduce frameworks, build tools, servers, external services, or dependencies without a clear need; discuss significant additions with the user first
-- Keep data, configuration, presentation, and application logic separated where the project's architecture makes that appropriate
+- Keep changes focused; avoid unrelated refactoring, formatting churn, and speculative features
+- Reuse existing patterns and dependencies where practical
+- Do not introduce frameworks, build tools, servers, external services, or dependencies without a clear need; discuss significant additions first
+- Separate data, configuration, presentation, and application logic where appropriate
 - Prefer simple, maintainable solutions over unnecessary abstraction
-- Preserve existing file and directory conventions unless there is a reason to improve them
+- Preserve established file and directory conventions unless there is a reason to change them
 - Do not add secrets, credentials, API keys, or unnecessary personal data to source control
 - Update documentation when a change affects setup, structure, configuration, behavior, or development workflow
 - Follow [Architecture and data design](architecture.md) for module boundaries, extensibility, dependencies, and persisted data when relevant
 
 ## Documentation maintenance
 
-- Treat documentation as part of the project, not as a place to accumulate notes indefinitely
-- Write requirements and instructions in clear, precise, unambiguous, and actionable language
-- Keep documentation concise while preserving all information needed to understand, use, develop, and maintain the project
-- Avoid duplicating the same information across files; maintain one canonical source for each rule or topic and link to it where useful
-- When adding or changing information, review the surrounding documentation and integrate the change into the appropriate section
-- Periodically review relevant documentation, especially after significant project changes
-- Remove or revise information that is obsolete, redundant, contradictory, or no longer useful
-- Do not shorten documentation at the expense of essential context, constraints, or operational steps
-- Document extension points and the steps for adding new variants when a project is designed to support them
+- Keep documentation concise but complete
+- Maintain one canonical source for each rule or topic; link to it rather than repeating it
+- Integrate changes into the appropriate existing section instead of appending disconnected notes
+- Remove or revise obsolete, redundant, contradictory, or no-longer-useful content
+- Preserve information needed to understand, use, develop, and maintain the project
+- Document extension points when the project is designed to support them
 
-## Verification
+## Tests and verification
 
-Verification is opt-in by default. Do not create, run, configure, or expand tests, test suites, build checks, linters, automated validation, or other verification workflows unless the user explicitly asks for them.
+By default, do not write or add tests, and do not run existing tests. Do not create test suites, testing infrastructure, build checks, linters, CI workflows, or other automated verification. Do these only when the user explicitly asks for them or gives a different instruction.
 
-- Do not add tests alongside a feature by default
-- Do not run existing tests or build commands by default
-- Do not introduce testing frameworks, CI checks, or validation infrastructure without explicit user approval
-- If the user asks for verification, first agree on an appropriate scope when the choice is not obvious
-- When verification is requested, identify the behavior that could be affected and use checks proportionate to the task
-- Never claim that a check passed unless it was actually run and its result was observed
-- State clearly when verification was not requested or was not performed
+When the user requests tests or verification:
+
+- Agree on the scope first if it is not clear
+- Choose checks proportionate to the change
+- Report exactly what was run and what the result showed
+- Never claim a check passed unless it was actually run and its result was observed
+
+If verification was not requested or was not performed, state that plainly when relevant.
 
 ## Default Git workflow
 
-Unless the user or the project explicitly requires another process, use a direct-to-default-branch workflow:
+Unless the user or project explicitly requires another process:
 
-1. Work directly on the repository's default branch (normally `main`); do not create a feature branch
+1. Work directly on the default branch, normally `main`; do not create a feature branch
 2. Make the smallest focused changes needed
 3. Inspect the complete diff against the current default branch
-4. Review changed content for correctness, scope, accidental edits, and consistency with the existing project
+4. Review changed content for correctness, scope, accidental edits, and consistency
 5. Commit the requested changes directly to the default branch; do not create a pull request
-6. Keep commits as the project's change history and convenient rollback points; do not rewrite published history or force-push
+6. Do not rewrite published history or force-push
 7. Do not deploy, publish, or release unless the user requested it or clearly authorized it
 
-A different workflow, such as feature branches and pull requests, should be used only when the user explicitly requests it. A project-specific workflow may differ only when it is clearly documented and authorized by the user.
+A different workflow should be used only when the user explicitly requests it or a clearly documented project-specific process requires it.
 
-## Scope and delivery
+## Delivery
 
-- Do not deploy, publish, release, delete important data, or perform other externally visible or destructive actions unless the user requested them or clearly authorized them
-- Follow the default direct-to-default-branch Git workflow above; committing the requested changes is part of the normal development workflow
-- Report the files or areas changed and any remaining limitations
+- Report the main files or areas changed and any remaining limitations
 - Keep the final explanation concise and understandable
+- Do not deploy, publish, release, or perform destructive actions without authorization
