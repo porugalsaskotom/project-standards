@@ -11,7 +11,7 @@ Before planning the project, establish two things:
 - **Project concept:** what the user wants to create, its purpose, and the main problem or need it should address
 - **Repository:** the GitHub repository URL, if a repository already exists
 
-If the project concept is missing or too vague to guide the work, ask the user what they want to create and what it should do. Do not invent a project concept or proceed on an unsupported guess.
+If the project concept is missing or too vague to guide the work, ask the user what they want to create and what it should do. Do not invent the concept or proceed on an unsupported guess.
 
 If no repository URL or repository context is available, ask whether a GitHub repository already exists. If it does, ask for its link. If it does not, continue with conceptual planning and proposed structure without assuming a repository exists.
 
@@ -45,7 +45,8 @@ Most projects benefit from:
 - clear communication with the user
 - concise, useful, and maintainable documentation
 - clear instructions for AI agents when agents will work in the repository
-- consistency between project decisions and its documentation
+- consistency between project decisions and their documentation
+- Russian as the default language for project text, unless the user or intended audience requires another language
 
 These principles do not require a separate file for each topic. Put them in the local `AGENTS.md` or the relevant existing document when that is sufficient.
 
@@ -56,13 +57,13 @@ Apply specialized standards only when the project has the corresponding concerns
 | Project concern | Relevant guidance |
 | --- | --- |
 | Software with multiple modules, meaningful data flows, or extension points | `project-workflow/architecture.md` |
-| Ongoing software development, code changes, tests, builds, or releases | `project-workflow/development.md` |
+| Ongoing software development | `project-workflow/development.md` |
 | Website, application, bot, or another product with user-facing text | `writing-rules/principles/typography.md`, if its conventions fit the product |
-| Interface with navigation, controls, labels, or repeated information | `writing-rules/principles/interface-minimalism.md` |
+| Interface with navigation, controls, labels, or repeated information | `writing-rules/principles/interface-minimalism.md` and `writing-rules/workflow/interface-copy.md` |
 | Project with external services, APIs, or integrations | Relevant architecture and development guidance, adapted to the integration |
 | Research archive, knowledge base, or source collection | Define project-specific rules for sources, metadata, organization, and traceability when needed |
 | Reusable skills, prompts, templates, or instruction libraries | Define project-specific rules for structure, naming, composition, and reuse when needed |
-| Structured content or datasets | Define project-specific schemas, validation, compatibility, and change rules when needed |
+| Structured content or datasets | Define project-specific schemas, compatibility, and change rules when needed |
 
 This table is a guide, not a rigid classification. A project may need several rows, only part of a row, or other project-specific guidance.
 
@@ -80,14 +81,16 @@ Typical starting points:
 Add separate documents only when they have a clear purpose. Examples include:
 
 - `ARCHITECTURE.md` for substantial architecture decisions and system boundaries
-- `DEVELOPMENT.md` for project-specific development, testing, and release procedures
+- `DEVELOPMENT.md` for project-specific development and release procedures
 - domain-specific guides for data formats, content types, research methods, integrations, or extension points
+
+For a product with user-facing interface text, use a dedicated copy or localization module/file as the default source of truth for visible strings. Choose its location and format to fit the project's stack. Do not scatter user-facing copy through application logic, handlers, or presentation code.
 
 These are examples, not mandatory filenames. Follow existing repository conventions where they are clear.
 
 Do not automatically create `PROJECT_WORKFLOW.md`, `WRITING_RULES.md`, or other standard documents in every project. Do not create empty or redundant files just to match a template.
 
-When useful, local instructions may summarize or adapt shared standards. Preserve their meaning, avoid unnecessary duplication, and keep the local repository understandable without requiring the agent to rediscover the entire central repository on every task.
+When useful, local instructions may summarize or adapt shared standards. Preserve their meaning, avoid unnecessary duplication, and keep the local repository understandable without requiring the agent to rediscover the entire standards repository on every task.
 
 ## 5. Prepare local standards and inheritance
 
@@ -112,10 +115,6 @@ The confirmation should state:
 4. **Local structure:** the proposed repository structure and any local instruction files to add or update
 5. **Open questions:** only decisions that genuinely need the user's input
 
-For example:
-
-> I understand that this project is a research archive for collecting sources, notes, and findings. I suggest using the communication and documentation principles as the baseline, with project-specific guidance for source metadata and research organization. Software architecture, code development, and interface standards are not currently relevant. I propose a concise README and AGENTS.md, plus a research organization guide if its rules need to be maintained separately.
-
 For a software project, identify the applicable architecture and development guidance, and include interface or writing standards only if the product has those concerns.
 
 Do not claim that a standard has been applied until its relevant guidance has actually been reviewed and incorporated into the plan.
@@ -135,4 +134,4 @@ When working in an existing repository:
 - avoid unrelated restructuring
 - keep documentation consistent with the actual implementation
 
-At completion, summarize what was created or changed, what was checked, and any remaining limitations.
+At completion, summarize what was created or changed and any remaining limitations. Do not run tests or other verification unless the user explicitly requests it.
