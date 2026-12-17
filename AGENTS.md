@@ -24,6 +24,7 @@ Follow [Local standards and shared inheritance](project-setup/local-standards.md
 When changing code, follow the relevant guidance in:
 
 - [Development workflow](project-workflow/development.md)
+- [Autonomous work mode](project-workflow/autonomous-mode.md), when the user authorizes a multi-step task or audit
 - [Architecture and data design](project-workflow/architecture.md)
 - [Communication workflow](project-workflow/communication.md)
 - [Interface copy workflow](writing-rules/workflow/interface-copy.md), when the product has user-facing interface text
