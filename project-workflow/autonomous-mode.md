@@ -64,6 +64,21 @@ A question about one finding does not necessarily block the entire authorized ta
 
 Do not continue indefinitely after the authorized task is complete. Stop when the agreed scope has been covered or when remaining work requires user decisions.
 
+## 4. Keep an authorized multi-step task moving
+
+An audit or investigation is one continuing task when the user authorized it as a whole. Completing one finding, sub-area, or safe fix does not complete the overall task if other in-scope work remains.
+
+- Maintain the remaining in-scope work as an internal checklist or work queue
+- After completing one item, continue to the next independent item in scope in the same work session; do not wait for the user to say "continue" again
+- Do not end a response with only a description of what you plan to investigate or fix next when that work is already authorized and can proceed
+- A "next step" is not a substitute for performing that step
+- Before treating the task as complete, compare the work completed against the original scope and the remaining checklist
+- Stop only when the authorized scope has been covered, all remaining items are blocked by a user decision or unavailable evidence, or a genuine safety/authorization boundary requires stopping
+- If one item is blocked, record the specific blocker and continue independent work; do not turn the blocker into a reason to end the entire audit
+- Progress reports may summarize completed work, but must not imply the overall task is finished while in-scope work remains
+
+When the remaining work is too large for one response, continue in subsequent work turns without asking the user to re-authorize the same scope. Clearly distinguish a progress update from a final completion report.
+
 ## 4. Make and commit focused changes
 
 For each safe correction:
