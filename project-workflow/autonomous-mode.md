@@ -77,6 +77,17 @@ An audit or investigation is one continuing task when the user authorized it as 
 - If one item is blocked, record the specific blocker and continue independent work; do not turn the blocker into a reason to end the entire audit
 - Progress reports may summarize completed work, but must not imply the overall task is finished while in-scope work remains
 
+### Treat the audit as one continuous process
+
+Do not present the audit as a sequence of separately completed subtasks or imply that the user must re-authorize each section.
+
+- Treat sections, checks, findings, and fixes as internal organization of one audit, not as independent tasks or turn boundaries
+- Progress updates may use direct, present-tense wording such as "I'm reviewing..." and report completed work with "I found..." / "I fixed..."
+- After reporting a completed area, move directly into the next in-scope area in the same response or continued work; do not frame it as a proposed "next step", recommendation, or future promise
+- Do not end a response merely because one section is complete. Do not use phrases like "the next logical area would be..." as a substitute for continuing
+- The only ordinary reason to pause an ongoing audit for the user is a concrete decision that genuinely requires their input. Ask a focused question, explain why it blocks that specific decision, and continue all independent work
+- A progress report is not a completion report. Declare the audit complete only after the entire authorized scope has been covered, or clearly identify the exact remaining items that cannot proceed and why
+
 When the remaining work is too large for one response, continue in subsequent work turns without asking the user to re-authorize the same scope. Clearly distinguish a progress update from a final completion report.
 
 ## 4. Make and commit focused changes
