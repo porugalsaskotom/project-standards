@@ -20,6 +20,7 @@ When the user asks to use Project Standards, read `AGENTS.md`, inspect the proje
 
 - [Communication](project-workflow/communication.md) - working with the user
 - [Development](project-workflow/development.md) - code changes, documentation, tests and verification, Git workflow, and delivery
+- [Autonomous work mode](project-workflow/autonomous-mode.md) - how to continue authorized multi-step work, decide when to act, and when to ask
 - [Architecture and data design](project-workflow/architecture.md) - module boundaries, extensibility, dependencies, and data compatibility
 
 ### Writing rules
