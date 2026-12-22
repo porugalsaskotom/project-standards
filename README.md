@@ -22,6 +22,8 @@ When the user asks to use Project Standards, read `AGENTS.md`, inspect the proje
 - [Development](project-workflow/development.md) - code changes, documentation, tests and verification, Git workflow, and delivery
 - [Autonomous work mode](project-workflow/autonomous-mode.md) - how to continue authorized multi-step work, decide when to act, and when to ask
 - [Architecture and data design](project-workflow/architecture.md) - module boundaries, extensibility, dependencies, and data compatibility
+- [Telegram bot development](project-workflow/telegram-bots.md) - Telegram update delivery, callback queries, and conversational flow state
+- [Cloudflare Workers deployment pattern](project-workflow/cloudflare-workers.md) - optional GitHub-to-Cloudflare deployment and resource guidance
 
 ### Writing rules
 
