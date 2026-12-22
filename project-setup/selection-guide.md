@@ -36,6 +36,8 @@ Use the following as a guide, not a rigid classification:
 | User-facing interface text | `writing-rules/principles/typography.md` and `writing-rules/workflow/interface-copy.md` |
 | Navigation, controls, labels, or repeated interface information | `writing-rules/principles/interface-minimalism.md` |
 | External services, APIs, or integrations | Relevant architecture and development guidance |
+| Telegram Bot API updates, callback queries, or multi-step chat flows | `project-workflow/telegram-bots.md` |
+| Cloudflare Workers deployment | `project-workflow/cloudflare-workers.md` when that platform and deployment pattern are selected |
 | Research archives, knowledge bases, datasets, reusable prompts, skills, or templates | Project-specific guidance when it provides practical value |
 
 A project may need several standards or only part of one. Do not apply software or interface guidance to a project that has no corresponding concerns.
