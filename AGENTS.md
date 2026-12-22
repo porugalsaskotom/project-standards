@@ -26,6 +26,8 @@ When changing code, follow the relevant guidance in:
 - [Development workflow](project-workflow/development.md)
 - [Autonomous work mode](project-workflow/autonomous-mode.md), when the user authorizes a multi-step task or audit
 - [Architecture and data design](project-workflow/architecture.md)
+- [Telegram bot development](project-workflow/telegram-bots.md), when the project uses Telegram Bot API updates
+- [Cloudflare Workers deployment pattern](project-workflow/cloudflare-workers.md), when that platform is selected
 - [Communication workflow](project-workflow/communication.md)
 - [Interface copy workflow](writing-rules/workflow/interface-copy.md), when the product has user-facing interface text
 
