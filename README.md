@@ -6,13 +6,14 @@ This repository is a source of guidance, not a template to copy in full. Select 
 
 ## Getting started
 
-When the user asks to use Project Standards, read `AGENTS.md`, inspect the project repository if available, and follow the [project initialization guide](project-setup/selection-guide.md). Apply only relevant standards and keep local instructions focused on project-specific needs.
+When the user asks to create, start, initialize, or set up a new project using Project Standards, first follow the mandatory [project creation workflow](project-setup/creation-workflow.md). The workflow routes the agent through project understanding, standard selection, agreement, and initialization. The user does not need to name the workflow.
 
 ## Documents
 
 ### Setup
 
 - `AGENTS.md` - entry point for AI agents
+- [Project creation workflow](project-setup/creation-workflow.md) - mandatory entry for every new project based on Project Standards
 - [Project initialization and standard selection](project-setup/selection-guide.md) - understand a project and choose applicable standards
 - [Local standards and shared inheritance](project-setup/local-standards.md) - extend shared guidance without copying it
 
@@ -44,4 +45,4 @@ When the user asks to use Project Standards, read `AGENTS.md`, inspect the proje
 - [Daily Telegram Bot](https://github.com/porugalsaskotom/daily-telegram-bot)
 - [Finally Normal Tests](https://github.com/porugalsaskotom/finally-normal-tests)
 
-These are examples of projects that have used local instructions. Their project-specific rules are not automatically universal standards.
+These are examples of projects that have used local instructions, not default project templates. Their product, architecture, and implementation decisions do not become requirements for another project unless the user explicitly asks to reuse them. Project Standards itself is the canonical baseline.
