@@ -15,9 +15,7 @@ This repository is the central source of shared standards. Apply it when the use
 
 When the user asks to create, start, initialize, or set up a new project based on Project Standards, follow the [Project creation workflow](project-setup/creation-workflow.md) before proposing project-specific architecture or creating project files. This is the mandatory entry point even when the user only says “create a project based on Project Standards”; do not require the user to remember or name the workflow.
 
-The creation workflow then directs the agent to the [Project initialization and standard selection guide](project-setup/selection-guide.md). Treat Project Standards as the canonical baseline. Do not select a connected project as a default template or infer product requirements from its local rules. Inspect a connected project only when the user explicitly asks to reuse it.
-
-- Follow the root [README](README.md) and the [Project creation workflow](project-setup/creation-workflow.md) when setting up a new project.
+The creation workflow then directs the agent to the [Project initialization and standard selection guide](project-setup/selection-guide.md). Read the root [README](README.md) for the standards index and current scope. Treat Project Standards as the canonical baseline. Do not select a connected project as a default template or infer product requirements from its local rules. Inspect a connected project only when the user explicitly asks to reuse it.
 
 ## Local standards
 
