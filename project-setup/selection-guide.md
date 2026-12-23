@@ -1,6 +1,6 @@
 # Project initialization and standard selection
 
-Use this guide to understand a project and select only the shared standards it needs. The goal is a coherent set of useful instructions, not a copy of this repository.
+This guide is the standard-selection step in the mandatory [Project creation workflow](creation-workflow.md). Use it to understand a project and select only the shared standards it needs. The goal is a coherent set of useful instructions, not a copy of this repository.
 
 ## 1. Confirm the essentials
 
