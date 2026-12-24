@@ -22,6 +22,7 @@ Use this workflow when changing code. Follow the project's existing architecture
 - Do not add secrets, credentials, API keys, or unnecessary personal data to source control
 - Update documentation when a change affects setup, structure, configuration, behavior, or development workflow
 - Follow [Architecture and data design](architecture.md) for module boundaries, extensibility, dependencies, and persisted data when relevant
+- When investigating or fixing a defect, follow [Diagnostics and troubleshooting](diagnostics-and-troubleshooting.md)
 
 ## Documentation maintenance
 
