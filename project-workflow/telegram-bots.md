@@ -2,6 +2,8 @@
 
 Use this guidance only for projects that receive or send Telegram Bot API updates. It supplements [Architecture and data design](architecture.md); it does not restate general module-boundary, language, copy, or Git rules.
 
+For the default GitHub + Cloudflare Workers infrastructure, follow [Telegram bot deployment on Cloudflare Workers](telegram-bot-cloudflare.md) and its [owner-facing setup guide](../project-setup/telegram-bot-cloudflare-setup.md). Do not invent a separate deployment or webhook-registration workflow when the shared default already applies.
+
 ## Update processing
 
 - Validate the webhook secret before processing a request. Validate update shape and enforce the project's chat, user, or role access rules before applying actions.
