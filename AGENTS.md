@@ -26,6 +26,7 @@ Follow [Local standards and shared inheritance](project-setup/local-standards.md
 When changing code, follow the relevant guidance in:
 
 - [Development workflow](project-workflow/development.md)
+- [Diagnostics and troubleshooting](project-workflow/diagnostics-and-troubleshooting.md), whenever investigating a defect, debugging unexpected behavior, or repairing an existing implementation
 - [Autonomous work mode](project-workflow/autonomous-mode.md), when the user authorizes a multi-step task or audit
 - [Architecture and data design](project-workflow/architecture.md)
 - [Telegram bot development](project-workflow/telegram-bots.md), when the project uses Telegram Bot API updates
