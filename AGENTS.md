@@ -29,6 +29,7 @@ When changing code, follow the relevant guidance in:
 - [Autonomous work mode](project-workflow/autonomous-mode.md), when the user authorizes a multi-step task or audit
 - [Architecture and data design](project-workflow/architecture.md)
 - [Telegram bot development](project-workflow/telegram-bots.md), when the project uses Telegram Bot API updates
+- [Telegram bot interface and inline-button style](project-workflow/telegram-bot-interface.md), when designing or changing Telegram inline keyboards
 - [Cloudflare Workers deployment pattern](project-workflow/cloudflare-workers.md), when that platform is selected
 - [Telegram bot infrastructure procedure](project-workflow/telegram-bot-cloudflare.md), when setting up or operating a Telegram bot on Cloudflare
 - [Telegram bot setup guide for the project owner](project-setup/telegram-bot-cloudflare-setup.md), when guiding the user through GitHub/Cloudflare/Telegram setup
