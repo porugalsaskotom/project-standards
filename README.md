@@ -21,6 +21,7 @@ When the user asks to create, start, initialize, or set up a new project using P
 
 - [Communication](project-workflow/communication.md) - working with the user
 - [Development](project-workflow/development.md) - code changes, documentation, tests and verification, Git workflow, and delivery
+- [Diagnostics and troubleshooting](project-workflow/diagnostics-and-troubleshooting.md) - evidence-based debugging, root-cause analysis, safe repairs, verification, and direct links for user actions
 - [Autonomous work mode](project-workflow/autonomous-mode.md) - how to continue authorized multi-step work, decide when to act, and when to ask
 - [Architecture and data design](project-workflow/architecture.md) - module boundaries, extensibility, dependencies, and data compatibility
 - [Telegram bot development](project-workflow/telegram-bots.md) - Telegram update delivery, callback queries, and conversational flow state
