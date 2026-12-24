@@ -37,6 +37,7 @@ Use the following as a guide, not a rigid classification:
 | Navigation, controls, labels, or repeated interface information | `writing-rules/principles/interface-minimalism.md` |
 | External services, APIs, or integrations | Relevant architecture and development guidance |
 | Telegram Bot API updates, callback queries, or multi-step chat flows | `project-workflow/telegram-bots.md` |
+| Telegram bot hosted on Cloudflare Workers with GitHub auto-deploy | `project-workflow/telegram-bot-cloudflare.md`; use `project-setup/telegram-bot-cloudflare-setup.md` when guiding the owner through setup |
 | Cloudflare Workers deployment | `project-workflow/cloudflare-workers.md` when that platform and deployment pattern are selected |
 | Research archives, knowledge bases, datasets, reusable prompts, skills, or templates | Project-specific guidance when it provides practical value |
 
