@@ -20,6 +20,8 @@ For the default GitHub + Cloudflare Workers infrastructure, follow [Telegram bot
 - Invalid input should keep the flow active and repeat a useful prompt. Successful completion should clear temporary flow state before showing the destination.
 - A back action should return to the correct context for the active flow. Keep this rule only when the bot offers back navigation or equivalent cancellation controls.
 
+For visual labels and keyboard layout, also follow [Telegram bot interface and inline-button style](telegram-bot-interface.md). Keep these presentation rules separate from callback identifiers and authorization logic.
+
 ## Inline buttons and callback queries
 
 - Treat callback identifiers and payload formats as an internal API between rendered keyboards and update handlers. Inspect both producers and consumers before changing them.
