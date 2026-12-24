@@ -24,7 +24,9 @@ When the user asks to create, start, initialize, or set up a new project using P
 - [Autonomous work mode](project-workflow/autonomous-mode.md) - how to continue authorized multi-step work, decide when to act, and when to ask
 - [Architecture and data design](project-workflow/architecture.md) - module boundaries, extensibility, dependencies, and data compatibility
 - [Telegram bot development](project-workflow/telegram-bots.md) - Telegram update delivery, callback queries, and conversational flow state
-- [Cloudflare Workers deployment pattern](project-workflow/cloudflare-workers.md) - optional GitHub-to-Cloudflare deployment and resource guidance
+- [Cloudflare Workers deployment pattern](project-workflow/cloudflare-workers.md) - GitHub-to-Cloudflare deployment and resource guidance
+- [Telegram bot infrastructure procedure](project-workflow/telegram-bot-cloudflare.md) - default architecture and agent operating procedure for Telegram bots
+- [Telegram bot setup guide](project-setup/telegram-bot-cloudflare-setup.md) - owner-facing setup of GitHub access, Cloudflare Builds, secrets, webhook, and D1 migrations
 
 ### Writing rules
 
