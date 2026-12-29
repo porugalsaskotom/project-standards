@@ -39,6 +39,7 @@ Use the following as a guide, not a rigid classification:
 | Telegram Bot API updates, callback queries, or multi-step chat flows | `project-workflow/telegram-bots.md` |
 | Telegram inline keyboards and button labels | `project-workflow/telegram-bot-interface.md` |
 | Telegram bot hosted on Cloudflare Workers with GitHub auto-deploy | `project-workflow/telegram-bot-cloudflare.md`; use `project-setup/telegram-bot-cloudflare-setup.md` when guiding the owner through setup |
+| Telegram bot logging on Cloudflare Workers | `project-workflow/telegram-bot-logging.md` - mandatory by default; enable persistent invocation logs and add minimal structured update start/completion/error events during project initialization |
 | Cloudflare Workers deployment | `project-workflow/cloudflare-workers.md` when that platform and deployment pattern are selected |
 | Research archives, knowledge bases, datasets, reusable prompts, skills, or templates | Project-specific guidance when it provides practical value |
 
