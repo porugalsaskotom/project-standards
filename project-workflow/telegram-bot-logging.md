@@ -12,6 +12,7 @@ The goal is simple: the bot records enough operational history automatically for
 - Use Cloudflare's native Workers Logs as the default log store. Do not create a D1 table, KV namespace, R2 bucket, external logging service, or scheduled cleanup job just for ordinary bot logs.
 - Use the retention and ingestion limits of the project's Cloudflare plan. Do not promise a fixed retention period or price in project documentation; check current Cloudflare plan details when needed.
 - Verify that a real Telegram update produces searchable log events after initial setup.
+- For an existing bot, do not assume that enabling Cloudflare invocation logs creates application-level stage events. Inspect the source and add the minimal structured start/completion/error events when adopting this standard.
 
 ## What to record
 
