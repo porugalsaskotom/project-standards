@@ -77,6 +77,16 @@ Use the exact environment variable names in the project's code and local `AGENTS
 
 Save the Worker configuration and ensure the values are available to the production environment.
 
+## 3.1 Enable persistent Worker logs
+
+1. Open the Worker → Settings / Observability (the dashboard location may vary) → Logs.
+2. Enable Workers observability and invocation/request logs.
+3. Enable persistent log storage.
+4. Keep logging enabled during normal operation; do not wait until a bot stops responding.
+5. After deployment, send a harmless Telegram command and verify that its Worker invocation and application log events are searchable.
+
+Follow the shared [Telegram bot logging and diagnosis standard](../project-workflow/telegram-bot-logging.md) for which events to record, what must never be logged, and how an agent investigates a reported failure.
+
 ## 4. Register the Telegram webhook once
 
 Webhook registration is a one-time setup action, not a deployment step.
