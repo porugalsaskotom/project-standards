@@ -2,7 +2,7 @@
 
 This is the default infrastructure workflow for a small Telegram bot hosted on Cloudflare Workers, unless the user explicitly chooses another platform or the product has requirements this setup cannot meet.
 
-It defines the agent's expected architecture and operating procedure. The companion [setup guide for the project owner](../project-setup/telegram-bot-cloudflare-setup.md) contains the dashboard steps, credentials, permissions, and one-time setup instructions.
+It defines the agent's expected architecture and operating procedure. The companion [logging and diagnosis standard](telegram-bot-logging.md) defines the default persistent logs and troubleshooting workflow. The [setup guide for the project owner](../project-setup/telegram-bot-cloudflare-setup.md) contains the dashboard steps, credentials, permissions, and one-time setup instructions.
 
 ## Default architecture
 
