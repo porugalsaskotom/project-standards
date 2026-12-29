@@ -47,6 +47,22 @@ Follow the owner-facing [setup guide](../project-setup/telegram-bot-cloudflare-s
 
 Do not treat an existing GitHub integration or a configured Builds page as proof of successful deployment. Verify an actual Build deployment.
 
+## Build and deployment verification
+
+A push, a triggered build, a successful build, and an active production deployment are different states. Do not report deployment success based only on seeing that a build was triggered.
+
+For each change that is expected to deploy:
+
+1. Identify the exact Git commit pushed to the configured production branch.
+2. Find the corresponding Cloudflare Workers Builds run and verify its source repository, branch, and commit.
+3. Inspect the build output when the run fails; report the actual failing step and error rather than inferring the cause from the GitHub push or a generic status.
+4. Confirm that the build completed successfully and that the resulting deployment/version is active for the intended Worker.
+5. For a Telegram bot change, exercise a representative Telegram interaction and inspect its outcome. For logging changes, also verify that the expected events are searchable and that Observability settings remain enabled.
+
+When using Cloudflare APIs or tools to inspect build history or deployments, use the identifier required by that specific endpoint. Do not assume the human-readable Worker name is interchangeable with an immutable script tag, deployment ID, or other resource identifier. Discover the correct identifier from the Worker/build metadata and pass it unchanged. Keep these identifiers distinct in notes and diagnosis.
+
+If the build is still running, say that deployment is pending. If the build succeeded but activation or runtime behavior has not been verified, state that distinction clearly. Never claim a production fix is verified until the relevant deployed version and behavior have been checked.
+
 ## Runtime configuration and secrets
 
 - Keep the Telegram bot token and webhook verification secret in Cloudflare Worker secrets, never in source control, README files, or GitHub Actions unless a one-time operation specifically requires them.
