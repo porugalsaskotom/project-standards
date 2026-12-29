@@ -10,6 +10,8 @@ Read the root `AGENTS.md` and this workflow. Then follow [Project initialization
 
 Read the relevant shared standards before making decisions they govern. Do not ask the user to repeat information already present in their request or available in the target repository.
 
+For a Telegram bot hosted on Cloudflare Workers, include the shared logging and diagnosis standard during initialization. Enable persistent Cloudflare invocation logs and implement the minimal structured update lifecycle events as part of the initial project setup, not as later optional hardening.
+
 ## 2. Separate known requirements from open decisions
 
 Maintain three groups while preparing the project:
