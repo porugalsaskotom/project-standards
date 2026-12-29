@@ -28,6 +28,7 @@ When the user asks to create, start, initialize, or set up a new project using P
 - [Telegram bot interface and inline-button style](project-workflow/telegram-bot-interface.md) - compact labels, action icons, add/edit/back controls, and confirmations
 - [Cloudflare Workers deployment pattern](project-workflow/cloudflare-workers.md) - GitHub-to-Cloudflare deployment and resource guidance
 - [Telegram bot infrastructure procedure](project-workflow/telegram-bot-cloudflare.md) - default architecture and agent operating procedure for Telegram bots
+- [Telegram bot logging and diagnosis](project-workflow/telegram-bot-logging.md) - default persistent Cloudflare logs and agent-led troubleshooting without owner-run diagnostic commands
 - [Telegram bot setup guide](project-setup/telegram-bot-cloudflare-setup.md) - owner-facing setup of GitHub access, Cloudflare Builds, secrets, webhook, and D1 migrations
 
 ### Writing rules
