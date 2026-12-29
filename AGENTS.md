@@ -33,6 +33,7 @@ When changing code, follow the relevant guidance in:
 - [Telegram bot interface and inline-button style](project-workflow/telegram-bot-interface.md), whenever creating, adding, removing, or changing any Telegram button, inline keyboard, navigation control, or interaction label. This is mandatory even when the user only asks for a button change and does not mention Project Standards.
 - [Cloudflare Workers deployment pattern](project-workflow/cloudflare-workers.md), when that platform is selected
 - [Telegram bot infrastructure procedure](project-workflow/telegram-bot-cloudflare.md), when setting up or operating a Telegram bot on Cloudflare
+- [Telegram bot logging and diagnosis](project-workflow/telegram-bot-logging.md), whenever operating or diagnosing a Telegram bot on Cloudflare
 - [Telegram bot setup guide for the project owner](project-setup/telegram-bot-cloudflare-setup.md), when guiding the user through GitHub/Cloudflare/Telegram setup
 - [Communication workflow](project-workflow/communication.md)
 - [Interface copy workflow](writing-rules/workflow/interface-copy.md), when the product has user-facing interface text
