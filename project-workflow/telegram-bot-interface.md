@@ -74,6 +74,16 @@ Every screen in a creation or editing flow must include a persistent `←` butto
 - Keep ordinary navigation distinct from cancellation in the callback and state logic, even when both use the same visual arrow.
 - Navigation and contextual actions may remain in a separate actions message on list or detail screens. The single-message rule applies to the creation or editing flow itself.
 
+## Contextual action screens
+
+When a list or detail view has a separate message for contextual actions, keep the action message heading simply as `действия`:
+
+- The immediately preceding list or detail screen establishes the context. The action screen operates on that current block or selection.
+- Do not repeat the category, list, project, object, or other context in the heading (for example, avoid `действия для ежедневных задач`).
+- Put only the available operations in the action keyboard, such as edit, delete, pause, or other actions relevant to the current context.
+- Do not add explanatory navigation or action labels that restate the context already visible in the preceding screen.
+- Preserve a clear and stable relationship between the context screen and its action screen. The action screen must never be ambiguous about which block it belongs to.
+
 ## Edit and rename
 
 - Use `✏️` for editing or renaming.
