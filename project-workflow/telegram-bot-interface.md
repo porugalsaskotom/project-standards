@@ -29,13 +29,21 @@ Do not write full instructions or repeat information already visible in the mess
 
 Use these as defaults, not as a reason to force an icon where it would confuse users. Keep symbols consistent within one bot.
 
-## Add flows
+## List screens and adding items
 
-- When a screen has exactly one obvious add action, use a single icon-only `➕` button.
-- When a screen offers multiple item types, show a separate button for each type, using `➕` plus the short type name. Example: `➕ категория`, `➕ объект`.
-- Do not insert an extra “что добавить?” screen when the available choices can be shown directly on the current screen.
-- Do not use a generic `➕` button if it hides a choice the user must make next.
-- If the item type is already unambiguous from the current context, avoid repeating its name.
+Use one consistent pattern for every screen that presents a list of items the user can add to:
+
+- The list and its add button belong to the same message and the same inline keyboard.
+- The final row of the list keyboard is the add button: a single `➕` button.
+- Place it after every existing item. Do not put the add button in a separate message, a separate action block, or a separate keyboard below the list.
+- If the list is empty, the same message contains just the `➕` button as its list control; do not add an empty-state message or placeholder item unless the product explicitly requires one.
+- The meaning of `➕` is determined by the list being displayed. For example, on a task list it starts task creation; on a category list it starts category or object creation as allowed by that category; on a list of projects it starts project creation.
+- If the current list context determines exactly one item type, the button can start that item's creation flow directly.
+- If more than one item type can be added, keep the single `➕` button at the end of the list. After it is pressed, ask the user to choose the type in the next step. Do not replace the list's add button with several type-specific buttons.
+- The add flow may use a temporary prompt or choice screen after the button is pressed. This does not change the rule that the entry point remains the final button in the list message.
+- Navigation and contextual actions, such as back, rename, or delete, may remain in a separate actions message when appropriate. The add button is not a contextual action and must stay with the list.
+
+This rule applies to all list screens, including main/root lists, category lists, task lists, and lists of nested entities. Apply it consistently whether the list has many items, one item, or no items.
 
 ## Back and cancellation
 
