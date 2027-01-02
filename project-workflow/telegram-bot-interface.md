@@ -50,6 +50,7 @@ This rule applies to all list screens, including main/root lists, category lists
 Creation and editing are interaction flows, not ordinary list screens. Keep each such flow in one Telegram message:
 
 - When a user starts creating or editing an item, transform the originating screen message into the first step of the flow instead of sending a second message and leaving the originating screen in place.
+- If the originating screen has a separate contextual-actions message, remove that actions message when the flow starts. During the flow, keep only the single message being used for the prompt and its inline keyboard.
 - Edit that same message as the user advances through prompts, choices, and input steps. Do not create a new message for each step.
 - Keep the flow's prompt and its inline keyboard together in that one message.
 - On successful completion, replace the flow message with the originating screen, refreshed to show the saved result. This should be the same screen the user would return to after cancelling the flow.
