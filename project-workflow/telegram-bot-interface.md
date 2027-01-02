@@ -82,8 +82,8 @@ This rule applies to all list screens, including main/root lists, category lists
 - Do not add decorative emoji to every button. Icons should communicate actions or object types, not decorate the keyboard.
 - Prefer one action per button and compact keyboard rows. Group related choices together; keep navigation actions at the bottom when practical.
 
-## Existing project patterns
+## Consistency across projects
 
-- Reminder uses `←` for back navigation, `Ⅱ` and `▶` for notification pause/resume, `✏️` plus a field name for editing, and `➕` for adding when the task category is already known.
-- Recordbook uses `➕` plus an item type when the user can create either a category or an object, and `✏️` plus the entity type when renaming.
-- These are examples of the shared style, not requirements to copy either project's product behavior.
+- Apply the list-screen rule above consistently across Telegram bot projects. A project-specific document may define what an item is or which item types are permitted, but should not move the add button away from the end of the list.
+- Keep the shared action vocabulary consistent: `➕` adds, `←` navigates back or cancels the current flow, `✏️` edits, and `🗑` deletes.
+- Project-specific differences belong in the meaning and subsequent flow of an action, not in the placement of the add button.
