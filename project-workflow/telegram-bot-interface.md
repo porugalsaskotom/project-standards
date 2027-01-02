@@ -19,7 +19,7 @@ Do not write full instructions or repeat information already visible in the mess
 | Meaning | Default label | When to add context |
 | --- | --- | --- |
 | Add | `➕` | Add a noun when there are multiple possible item types, such as `➕ категория` and `➕ объект` |
-| Back / return | `←` | Never add “назад”, “вернуться”, “к списку”, or a destination label when the navigation context is clear |
+| Back / return / cancel flow | `←` | Never add “назад”, “вернуться”, “отмена”, or a destination label when the navigation context is clear |
 | Edit / rename | `✏️` | Add the short target, e.g. `✏️ категория`, `✏️ объект`, `✏️ название` |
 | Delete | `🗑` or `🗑 удалить` | Prefer a short explicit label if deletion could be confused with another destructive action |
 | Pause | `Ⅱ` | Use alone when the target is clear from the current screen |
@@ -45,12 +45,34 @@ Use one consistent pattern for every screen that presents a list of items the us
 
 This rule applies to all list screens, including main/root lists, category lists, task lists, and lists of nested entities. Apply it consistently whether the list has many items, one item, or no items.
 
-## Back and cancellation
+## Single-message interaction flows
 
-- Use the icon-only `←` for returning to the previous screen.
-- Do not append “назад”, “отмена”, “к списку”, or the destination screen name when the action is clear.
-- A back arrow in an input flow may cancel that flow. It must clear temporary flow state and return to the correct originating screen.
-- Keep destructive cancellation and ordinary navigation behavior distinct in the callback logic even if both use the same visual arrow.
+Creation and editing are interaction flows, not ordinary list screens. Keep each such flow in one Telegram message:
+
+- When a user starts creating or editing an item, transform the originating screen message into the first step of the flow instead of sending a second message and leaving the originating screen in place.
+- Edit that same message as the user advances through prompts, choices, and input steps. Do not create a new message for each step.
+- Keep the flow's prompt and its inline keyboard together in that one message.
+- On successful completion, replace the flow message with the originating screen, refreshed to show the saved result. This should be the same screen the user would return to after cancelling the flow.
+- Apply this pattern to all creation and editing flows, including multi-step forms and nested entities. Project-specific standards may define the steps and fields, but should not create a separate message for each step.
+- If Telegram cannot edit the current message for a particular interaction (for example, because the message type or API constraints prevent it), use the smallest practical fallback and preserve the one-message flow wherever possible.
+
+## Cancellation from creation and editing flows
+
+Every screen in a creation or editing flow must include a persistent `←` button:
+
+- The button is available at every step, including type selection, text input prompts, and confirmation screens.
+- Pressing it cancels the entire current creation or editing operation, discards all unsaved changes and temporary flow data, and returns to the originating screen.
+- The originating screen is the same screen that is shown after successful completion, refreshed with current saved data. On cancellation, no new item or edit is saved.
+- The `←` button in these flows means “cancel this operation and return to its origin”; it does not mean “go back one step” within the form. If step-by-step navigation is needed, it must be represented separately and must not replace the persistent cancellation control.
+- Clear the flow state and any temporary data on cancellation so that a later interaction cannot resume or accidentally submit the abandoned operation.
+- If the operation has already been committed, the cancellation control must no longer be offered as though the operation were still unsaved.
+
+## Back and ordinary navigation
+
+- Use the icon-only `←` for returning to the previous screen when the destination is clear.
+- Do not append “назад”, “вернуться”, “к списку”, or the destination screen name when the action is clear.
+- Keep ordinary navigation distinct from cancellation in the callback and state logic, even when both use the same visual arrow.
+- Navigation and contextual actions may remain in a separate actions message on list or detail screens. The single-message rule applies to the creation or editing flow itself.
 
 ## Edit and rename
 
@@ -58,6 +80,7 @@ This rule applies to all list screens, including main/root lists, category lists
 - Add a short noun when the screen has multiple editable entities or fields: `✏️ категория`, `✏️ объект`, `✏️ название`, `✏️ описание`.
 - Avoid phrases such as “переименовать категорию” or “редактировать описание”.
 - If the screen has only one obvious editable target, the icon alone may be used.
+- Once editing begins, follow the single-message interaction-flow and cancellation rules above.
 
 ## Destructive actions and confirmation
 
@@ -85,5 +108,6 @@ This rule applies to all list screens, including main/root lists, category lists
 ## Consistency across projects
 
 - Apply the list-screen rule above consistently across Telegram bot projects. A project-specific document may define what an item is or which item types are permitted, but should not move the add button away from the end of the list.
+- Apply the single-message interaction-flow and persistent cancellation rules consistently across Telegram bot projects. Project-specific documents may define local flow steps and return destinations, but should not weaken the one-message flow or remove the cancellation control from any unsaved step.
 - Keep the shared action vocabulary consistent: `➕` adds, `←` navigates back or cancels the current flow, `✏️` edits, and `🗑` deletes.
-- Project-specific differences belong in the meaning and subsequent flow of an action, not in the placement of the add button.
+- Project-specific differences belong in the meaning and subsequent flow of an action, not in the placement of the add button or the basic behavior of creation and editing flows.
